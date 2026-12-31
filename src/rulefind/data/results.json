@@ -1,0 +1,208 @@
+[
+ {
+  "table": "t_biocase_identification_r91800_c38",
+  "rows": 91799,
+  "columns": 38,
+  "real rules": 14,
+  "listed, real": {
+   "holds on every row": [
+    26,
+    14
+   ],
+   "holds on 99% of rows": [
+    31,
+    14
+   ],
+   "better than luck (mu)": [
+    20,
+    14
+   ],
+   "rulefind": [
+    16,
+    14
+   ]
+  },
+  "average precision": {
+   "holds on 99% of rows": 0.356,
+   "better than luck (mu)": 0.508,
+   "rulefind": 0.982
+  },
+  "tool lists": [
+   16,
+   14
+  ],
+  "listed but not marked": [
+   "Subgenus > GenusOrMonomial",
+   "_unitguid > _timestamp"
+  ],
+  "missed": [],
+  "changed on purpose": {
+   "cells": 1005,
+   "places named": 758,
+   "of these, two cells named": 2,
+   "changed cells named": 760,
+   "right value offered": 704,
+   "without the blame step": [
+    2206,
+    790
+   ],
+   "rules still listed": 16,
+   "rules before": 16,
+   "still hold on every row": 2
+  }
+ },
+ {
+  "table": "t_biocase_gathering_namedareas_r137711_c11",
+  "rows": 137710,
+  "columns": 11,
+  "real rules": 5,
+  "listed, real": {
+   "holds on every row": [
+    7,
+    3
+   ],
+   "holds on 99% of rows": [
+    10,
+    5
+   ],
+   "better than luck (mu)": [
+    9,
+    5
+   ],
+   "rulefind": [
+    9,
+    5
+   ]
+  },
+  "average precision": {
+   "holds on 99% of rows": 0.381,
+   "better than luck (mu)": 0.441,
+   "rulefind": 0.591
+  },
+  "tool lists": [
+   9,
+   5
+  ],
+  "listed but not marked": [
+   "AreaClass > Sequence",
+   "AreaCode > Sequence",
+   "AreaName > Sequence",
+   "Sequence > AreaClass"
+  ],
+  "missed": [],
+  "changed on purpose": {
+   "cells": 677,
+   "places named": 599,
+   "of these, two cells named": 140,
+   "changed cells named": 599,
+   "right value offered": 527,
+   "without the blame step": [
+    1519,
+    551
+   ],
+   "rules still listed": 9,
+   "rules before": 9,
+   "still hold on every row": 0
+  }
+ },
+ {
+  "table": "t_biocase_identification_highertaxon_r562959_c3",
+  "rows": 562958,
+  "columns": 3,
+  "real rules": 1,
+  "listed, real": {
+   "holds on every row": [
+    0,
+    0
+   ],
+   "holds on 99% of rows": [
+    1,
+    1
+   ],
+   "better than luck (mu)": [
+    1,
+    1
+   ],
+   "rulefind": [
+    1,
+    1
+   ]
+  },
+  "average precision": {
+   "holds on 99% of rows": 1.0,
+   "better than luck (mu)": 1.0,
+   "rulefind": 1.0
+  },
+  "tool lists": [
+   1,
+   1
+  ],
+  "listed but not marked": [],
+  "missed": [],
+  "changed on purpose": {
+   "cells": 932,
+   "places named": 1038,
+   "of these, two cells named": 0,
+   "changed cells named": 927,
+   "right value offered": 927,
+   "without the blame step": [
+    1042,
+    929
+   ],
+   "rules still listed": 1,
+   "rules before": 1,
+   "still hold on every row": 0
+  }
+ },
+ {
+  "table": "tax",
+  "rows": 1000000,
+  "columns": 15,
+  "real rules": 3,
+  "listed, real": {
+   "holds on every row": [
+    4,
+    3
+   ],
+   "holds on 99% of rows": [
+    4,
+    3
+   ],
+   "better than luck (mu)": [
+    4,
+    3
+   ],
+   "rulefind": [
+    4,
+    3
+   ]
+  },
+  "average precision": {
+   "holds on 99% of rows": 0.639,
+   "better than luck (mu)": 0.639,
+   "rulefind": 1.0
+  },
+  "tool lists": [
+   4,
+   3
+  ],
+  "listed but not marked": [
+   "FNameString > GenderString"
+  ],
+  "missed": [],
+  "changed on purpose": {
+   "cells": 4942,
+   "places named": 4940,
+   "of these, two cells named": 0,
+   "changed cells named": 4940,
+   "right value offered": 4940,
+   "without the blame step": [
+    4944,
+    4941
+   ],
+   "rules still listed": 4,
+   "rules before": 4,
+   "still hold on every row": 0
+  }
+ }
+]
