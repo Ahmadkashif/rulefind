@@ -1,0 +1,149 @@
+[
+ {
+  "table": "hospital",
+  "rows": 114919,
+  "columns": 15,
+  "real rules": 29,
+  "listed, real": {
+   "holds on every row": [
+    22,
+    22
+   ],
+   "holds on 99% of rows": [
+    31,
+    29
+   ],
+   "better than luck (mu)": [
+    29,
+    29
+   ],
+   "rulefind": [
+    29,
+    29
+   ]
+  },
+  "average precision": {
+   "holds on 99% of rows": 1.0,
+   "better than luck (mu)": 1.0,
+   "rulefind": 1.0
+  },
+  "tool lists": [
+   29,
+   29
+  ],
+  "listed but not marked": [],
+  "missed": [],
+  "changed on purpose": {
+   "cells": 2574,
+   "places named": 2623,
+   "of these, two cells named": 1,
+   "changed cells named": 2574,
+   "right value offered": 2571,
+   "without the blame step": [
+    9485,
+    2574
+   ],
+   "rules still listed": 29,
+   "rules before": 29,
+   "still hold on every row": 0
+  }
+ },
+ {
+  "table": "adult",
+  "rows": 32561,
+  "columns": 15,
+  "real rules": 2,
+  "listed, real": {
+   "holds on every row": [
+    2,
+    2
+   ],
+   "holds on 99% of rows": [
+    2,
+    2
+   ],
+   "better than luck (mu)": [
+    2,
+    2
+   ],
+   "rulefind": [
+    2,
+    2
+   ]
+  },
+  "average precision": {
+   "holds on 99% of rows": 1.0,
+   "better than luck (mu)": 1.0,
+   "rulefind": 1.0
+  },
+  "tool lists": [
+   2,
+   2
+  ],
+  "listed but not marked": [],
+  "missed": [],
+  "changed on purpose": {
+   "cells": 108,
+   "places named": 108,
+   "of these, two cells named": 108,
+   "changed cells named": 108,
+   "right value offered": 108,
+   "without the blame step": [
+    216,
+    108
+   ],
+   "rules still listed": 2,
+   "rules before": 2,
+   "still hold on every row": 0
+  }
+ },
+ {
+  "table": "t_biocase_gathering_r90992_c35",
+  "rows": 90991,
+  "columns": 35,
+  "real rules": 1,
+  "listed, real": {
+   "holds on every row": [
+    7,
+    0
+   ],
+   "holds on 99% of rows": [
+    9,
+    1
+   ],
+   "better than luck (mu)": [
+    6,
+    1
+   ],
+   "rulefind": [
+    1,
+    1
+   ]
+  },
+  "average precision": {
+   "holds on 99% of rows": 0.125,
+   "better than luck (mu)": 0.167,
+   "rulefind": 1.0
+  },
+  "tool lists": [
+   1,
+   1
+  ],
+  "listed but not marked": [],
+  "missed": [],
+  "changed on purpose": {
+   "cells": 116,
+   "places named": 101,
+   "of these, two cells named": 0,
+   "changed cells named": 101,
+   "right value offered": 101,
+   "without the blame step": [
+    146,
+    112
+   ],
+   "rules still listed": 1,
+   "rules before": 1,
+   "still hold on every row": 0
+  }
+ }
+]
